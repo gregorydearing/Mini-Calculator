@@ -29,10 +29,3 @@ python calculator.py
 ## 📄 License
 
 MIT License © 2025 Greg Dearing
-  
-- The License section shows you’re a professional developer who cares about reuse rights.  
-
-If you update your README like this, it’s ready to commit and push to GitHub.  
-
-Do you want me to give the **exact commit and push commands** for this update?
-```
