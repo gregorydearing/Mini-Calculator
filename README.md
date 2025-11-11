@@ -29,12 +29,7 @@ python calculator.py
 ## 📄 License
 
 MIT License © 2025 Greg Dearing
-
-```
-
-✅ Notes:
-- The triple backticks after `python calculator.py` close the code block.  
-- The `---` lines are optional but make the README easier to read.  
+  
 - The License section shows you’re a professional developer who cares about reuse rights.  
 
 If you update your README like this, it’s ready to commit and push to GitHub.  
